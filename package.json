@@ -53,7 +53,7 @@
     "@playwright/test": "^1.55.0",
     "@storybook/addon-a11y": "^9.1.5",
     "@storybook/addon-docs": "^9.1.5",
-    "@storybook/addon-vitest": "^9.1.5",
+    "@storybook/addon-vitest": "^9.1.22",
     "@storybook/nextjs-vite": "^9.1.5",
     "@types/d3": "^7.4.3",
     "@types/d3-cloud": "^1.2.9",
